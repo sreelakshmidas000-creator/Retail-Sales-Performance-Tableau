@@ -1,0 +1,8 @@
+# Ignore ZIP backup
+archive (3).zip
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
