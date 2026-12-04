@@ -6,3 +6,4 @@ archive (3).zip
 *.log
 Thumbs.db
 .DS_Store
+*.twbr
